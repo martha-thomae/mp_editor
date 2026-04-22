@@ -313,6 +313,9 @@ export class StaffSelectComponent implements OnInit {
           this.processAccidental(event.key);
           event.preventDefault();
           break;
+        case 'L':
+          // Lacuna (with no extent)
+          
         }
     }
     this.updateSVG();
