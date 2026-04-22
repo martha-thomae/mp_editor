@@ -15,7 +15,7 @@ export class MEIDocument {
   _meiDoc: Document;
 
   get notationType(): string {
-    if (/Ars[_ ](antiqua|nova)/.test(this.notationSubtype)) {
+    if (/Ars[_ ](antiqua|nova)|English_notation/.test(this.notationSubtype)) {
       return "mensural.black";
     } else {
       return "mensural.white";
